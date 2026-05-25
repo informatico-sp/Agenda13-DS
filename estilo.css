@@ -1,0 +1,70 @@
+/* CSS externo: define o visual principal da página */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f3f3f8;
+    color: #222;
+}
+
+/* Container com Flexbox para deixar as seções lado a lado */
+#container-principal {
+    display: flex;
+    gap: 20px;
+    padding: 30px;
+    justify-content: center;
+    align-items: stretch;
+    flex-wrap: wrap;
+}
+
+/* Classe usada para padronizar cada seção */
+.secao {
+    background-color: white;
+    width: 30%;
+    min-width: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* IDs para personalizar cada área */
+#filmes {
+    border-top: 6px solid #b22222;
+}
+
+#musica {
+    border-top: 6px solid #6a5acd;
+}
+
+#games {
+    border-top: 6px solid #228b22;
+}
+
+/* Classe para padronizar os títulos */
+.titulo-secao {
+    font-size: 24px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+/* Classe para padronizar as imagens */
+.imagem-portal {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-bottom: 12px;
+}
+
+/* Estilo dos parágrafos */
+p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #1f1f3d;
+    color: white;
+}
